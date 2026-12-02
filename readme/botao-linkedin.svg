@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="88" viewBox="0 0 304 88" role="img" aria-label="LinkedIn"><title>LinkedIn</title><style>@font-face{font-family:"hb";src:url(data:font/woff2;base64,d09GMgABAAAAAAOsABAAAAAABwgAAANQAAEAxQAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgUgccgZgP1NUQVQ2AGQRCAqESINJATYCJAMwCxoABCAFZgcgDAcbVwUAjoTcROvNVQzlRzw82fXfuVXVb9Dz/9rMFIGKAEWQB7sOAdX/v5+7E8Tj3P39mVVKg9AJkRAJhUOJDNxUOxeP2PlGEV66H6QwC3MMa/N9sNnAZoENfD6H6TZB8fAIJGWWRvT1SyMwACRJ6Ag9PSHQt6iVpU2D8Ty8Ht7ZInhVoFaBOGywRnCPQCiSrtCVbIuI/e3dapiy/uAhnziVBenFcip0e9ENEBoZIWT4fUOSFSSBvm1Ve8HJC9BsVA2wYeFNsvkZtY2nSu/qyZPZWKhn/eFYb84EVJg6NoRGSXOl0zSkC9KeALYZLxH7gzaWJrVNySVJGQEA226XzMO3BR2Z//j/RfK7cRSAgPgxPYEFZSF0JcwqsKh07Gi8xeHLT46b/QwM1sQcIJQJGbO6QacVOwIzmlHGgrYSNzAxg2qNYv331m/qI/WhekO9tl5TrxLMI0LUagaEAZgTM+NKvIWBammEkPyc3QclE6tMzTKjkLh11lLaZoZy8Mve+Vp1crOrtPbcNm2hz5zmoAvG4zh9MmkvHC2X29KPe4e7XziZxOnjcf+C4dBpoxFsOnLaabMOYtrNAOAVQza+2V749jzttcNhm9u0P661x+61p0O3qHcvDeKJB3IHqZ9PXzSRsOAB/3P+JzZ94u+VHv9kpl+//XDah9M/nzG9XR94r9xujSdOesLqT5y0j7kDj+3myOfcR2POLfKGzHnp+2In/Zy0ZTulFcykbiHPL1fwfG6hVOIR8n1yBd/vEcKc7bZrt2cdT7r3G288ilyOhf9xzvk+dliI47dp+X+LbqhhyHnur8WXzP6e8tmG2zRlsOyPJ/14wibXyxU+L1tt+/8Zrnjph3dOemf4zF/bbP2yKWLttsec0lwfbDDK9WVjg89sDMSDAMukpjrylLeL62JKf1E2BJbBHemZeqNAePGG7t0nHvC27m/dnL+Ezyf3zg1frHYkDbr113Qw/h1MSSC4xHE6jYGTzcy5uc0gnWZ+X1sj9aye9gZSWs6chpZNM1smrWVZ71lGd6MbqyAwsLhGVxKMHVMWq8ui9Lrp+IJgYDo4Ozr3FzSHvsXtbGBkZ65jrWRgYmRsK2KrY26iJwuz0IEQgHqtldH4kahnP1guBgAAAA==) format("woff2")}
+.e{opacity:0;animation:e .8s cubic-bezier(.2,.7,.25,1) forwards}
+@keyframes e{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.f{opacity:0;animation:f 1s ease-out forwards}
+@keyframes f{to{opacity:1}}
+.l{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:l 1.1s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes l{to{transform:scaleX(1)}}
+.brilho{animation:brilho 7s ease-in-out 2s infinite}
+@keyframes brilho{0%{transform:translateX(-300px) skewX(-18deg)}40%,100%{transform:translateX(1400px) skewX(-18deg)}}
+.flutua{animation:flutua 6s ease-in-out infinite alternate}
+@keyframes flutua{from{transform:translateY(4px)}to{transform:translateY(-6px)}}
+.respira{animation:respira 3s ease-in-out infinite}
+@keyframes respira{0%,100%{opacity:1}50%{opacity:.4}}
+.onda{transform-box:fill-box;transform-origin:center;animation:onda 2.4s ease-out infinite}
+@keyframes onda{from{transform:scale(1);opacity:.7}to{transform:scale(3.2);opacity:0}}
+.deriva{animation:deriva 16s ease-in-out infinite alternate}
+@keyframes deriva{from{transform:translate(-40px,12px)}to{transform:translate(50px,-16px)}}
+</style><defs><clipPath id="moldura"><rect width="304" height="88" rx="44"/></clipPath><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#151312"/><stop offset="1" stop-color="#E0A93B"/></linearGradient><linearGradient id="lz" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#moldura)"><rect width="304" height="88" fill="none"/><rect x="2.5" y="2.5" width="299" height="83" rx="41.5" fill="#151312" stroke="#E0A93B" stroke-width="3"/><rect class="brilho" x="-140" y="0" width="110" height="88" fill="url(#lz)"/><g transform="translate(74.0 26) scale(1.5)" fill="none" stroke="#EDE6DA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.01M12 17v-4c0-1.6 1-2.6 2.4-2.6S17 11.4 17 13v4M12 10.5V17"/></g><text x="120.0" y="54.0" font-family="hb" font-size="29" fill="#EDE6DA" text-anchor="start" letter-spacing="0">LinkedIn</text></g></svg>
